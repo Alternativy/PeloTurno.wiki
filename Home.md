@@ -1,5 +1,7 @@
 Welcome to the PeloTurno wiki!
 
+### To-do:
+
 - Agregar validadores a los input del formulario html
 
 - Un poco mas de margin entre los diferentes inputs 
