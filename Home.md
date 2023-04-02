@@ -1,5 +1,3 @@
-Welcome to the PeloTurno wiki!
-
 ### To-do:
 
 - Agregar validadores a los input del formulario html
