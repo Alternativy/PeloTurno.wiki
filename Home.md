@@ -19,6 +19,10 @@
 * Al abrir la pagina aparece Crear partido o Unirse a un partido.
 
 ***
+### Ver referencia
+[https://valoplant.gg/](https://valoplant.gg/)
+
+***
 
 ### Sección Partido
 
