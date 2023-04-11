@@ -56,15 +56,15 @@ La forma en que lo haces dependerá del tipo de autenticación que estás utiliz
 
 Por ejemplo, puedes utilizar el siguiente código para almacenar el identificador único del usuario en una cookie:
 
-`javascript`
-`Copy code`
-`firebase.auth().onAuthStateChanged(function(user) {`
-  `if (user) {`
-    `document.cookie = "firebase_uid=" + user.uid;`
-  `} else {`
-    `document.cookie = "firebase_uid=";`
-  `}`
-`});`
+`
+firebase.auth().onAuthStateChanged(function(user) {
+  if (user) {
+    document.cookie = "firebase_uid=" + user.uid;
+  } else {
+    document.cookie = "firebase_uid=";
+  }
+});
+`
 
 Este código utiliza el método onAuthStateChanged de Firebase Authentication para escuchar los cambios en el estado de autenticación del usuario. Si hay un usuario autenticado, se almacena su identificador único en una cookie llamada "firebase_uid".
 
