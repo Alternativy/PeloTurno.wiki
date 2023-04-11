@@ -71,9 +71,7 @@ Este código utiliza el método onAuthStateChanged de Firebase Authentication pa
 
 Alternativamente, puedes utilizar Local Storage para almacenar el identificador único del usuario en el navegador. Por ejemplo, puedes utilizar el siguiente código para almacenar el identificador único en Local Storage:
 
-
-javascript
-Copy code
+```
 firebase.auth().onAuthStateChanged(function(user) {
   if (user) {
     localStorage.setItem("firebase_uid", user.uid);
@@ -81,6 +79,8 @@ firebase.auth().onAuthStateChanged(function(user) {
     localStorage.removeItem("firebase_uid");
   }
 });
+```
+
 Este código utiliza el mismo método onAuthStateChanged para escuchar los cambios en el estado de autenticación del usuario, y si hay un usuario autenticado, se almacena su identificador único en Local Storage utilizando el método setItem.
 
 De esta manera, puedes utilizar cookies o Local Storage para almacenar el identificador único del usuario en su navegador y utilizarlo para identificar al usuario en tu aplicación. Es importante tener en cuenta que las cookies y Local Storage tienen diferentes consideraciones de seguridad, y deberás evaluar cuál es la mejor opción para tu caso específico.
