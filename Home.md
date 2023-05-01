@@ -2,13 +2,8 @@
 
 ### To-do:
 
-- Agregar validadores a los input del formulario html
-
-- Un poco mas de margin entre los diferentes inputs 
-- Probar un borde mas redondeado al conteiner amarillo
-- Poner blur al background cancha de bafield.
-- Agregar logo en el nav-bar header y cambiar tipo de fuente a 'Peloturno'.
-- Nav-bar boton de menu responsive mobile (ver plantilla bootstrap)
+- Modificar lista de jugadores para que sean items que se puedan mover de forma dinamica drag and drop 
+[https://contactmentor.com/react-drag-drop-list/](https://contactmentor.com/react-drag-drop-list/)
 
 ***
 
